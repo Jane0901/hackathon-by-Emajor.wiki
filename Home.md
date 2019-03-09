@@ -1,6 +1,7 @@
 * 程式放置：hackathon-by-Emajor
 * 簡報放置：[Google雲端資料夾](https://drive.google.com/drive/folders/1fqIPyR9PHvB2I6ufB4_s7sw9jpplc-qE?usp=sharing)
 * 基本檔案傳送：AirDrop
+* 簡報所需USB*1：柏銘
 
 ---
 
