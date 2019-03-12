@@ -1,0 +1,1 @@
+[Some good Shiny sample by Dean Attali](https://deanattali.com/shiny/)
