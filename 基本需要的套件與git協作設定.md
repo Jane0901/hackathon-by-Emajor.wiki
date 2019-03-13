@@ -1,0 +1,62 @@
+```
+library(tidyverse)
+library(ggplot2)
+library(ggmap)
+library(shiny)
+library(XML)
+library(jsonlite)
+library(htrr)
+library(stringr)
+library(lubridate)
+library(mapproj)
+library(bbplot) #the BBC stlye Data-Viz, and maybe its useful =)
+> [BBC stlye Data-Viz](https://bbc.github.io/rcookbook/)
+```
+
+
+---
+
+```
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+*.Rproj
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+.Rprofile
+
+# produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+/*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+.Rproj.user
+.DS_Store
+```
