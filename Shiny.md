@@ -1,3 +1,7 @@
 [Some good Shiny sample by Dean Attali](https://deanattali.com/shiny/)
 
 [Application layout guide (OFFICIAL)](http://shiny.rstudio.com/articles/layout-guide.html)
+
+`shinyapp(ui, server, options = list(height = 500))`
+
+>  For the widget size and layout to work well in all of these contexts, we recommend that the total height of the widget is no larger than 500 pixels. This is not a hard and fast rule, but HTML5 slides can typically only display content less than 500px in height, so if you want your widget to be usable within presentations, this is a good guideline to follow.
