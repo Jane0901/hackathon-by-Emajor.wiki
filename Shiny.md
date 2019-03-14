@@ -18,3 +18,9 @@
 ### If neccssary
 
 [debugging for Shiny](http://shiny.rstudio.com/articles/debugging.html)
+
+[bootswatch](https://bootswatch.com)
+
+Bootstrap themes are typically specified using a single CSS source file (although it’s possible for them to have associated images, css, or fonts as well). If you’ve saved a theme at the location `www/bootstrap.css` **within your application directory** then you would link it in using this code:
+
+`ui <- fluidPage(theme = "bootstrap.css", titlePanel("My Application")`
