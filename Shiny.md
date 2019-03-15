@@ -24,6 +24,8 @@ renderText  | Character vectors
 
 - [Shiny offical gallery](http://shiny.rstudio.com/gallery/)
 
+- [shinythemes](https://rstudio.github.io/shinythemes/)
+
 - [Some good Shiny sample by Dean Attali](https://deanattali.com/shiny/)
 
 - [Application layout guide (OFFICIAL)](http://shiny.rstudio.com/articles/layout-guide.html)
