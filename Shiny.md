@@ -1,3 +1,29 @@
+- [Function reference](http://shiny.rstudio.com/reference/shiny/1.2.0/)
+
+> 只要看UI Layout、UI Inputs、UI Output、Rendering functions這幾個即可。以下為常見的幾個
+
+R Function | Input Type
+---|---
+selectInput | A box with choices to select from
+sliderInput | A slider bar
+radioButtons | A set of radio buttons
+textInput | A field to enter text
+checkboxInput | A single check box
+dateInput | A calendar to aid date selection
+dateRangeInput | A pair of calendars for selecting a date range
+fileInput | A file upload control wizard
+---|---
+renderPlot | R graphics output
+renderPrint | R printed output
+renderTable | Data frame, matrix, other table like structures
+renderText  | Character vectors
+
+
+
+
+
+- [Shiny offical gallery](http://shiny.rstudio.com/gallery/)
+
 - [Some good Shiny sample by Dean Attali](https://deanattali.com/shiny/)
 
 - [Application layout guide (OFFICIAL)](http://shiny.rstudio.com/articles/layout-guide.html)
