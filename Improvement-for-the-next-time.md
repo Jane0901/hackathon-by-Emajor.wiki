@@ -14,6 +14,9 @@
 
 4. 關於花多少時間justify你沒做到的但是存在的大夢想，以及專注介紹你完成的Feature，孰輕孰重，有賴該場比賽的氛圍，值得近一步詢問和討論。
 
+5. 無法在 Office for Windows 中播放 QuickTime 影片
+> [使用一般電影格式，如 MPEG 2、 MPEG 4或 AVI](https://support.office.com/zh-tw/article/%E6%88%91%E7%84%A1%E6%B3%95%E5%9C%A8-office-for-windows-%E4%B8%AD%E6%92%AD%E6%94%BE-quicktime-%E5%BD%B1%E7%89%87-77748fd5-654a-4f98-b027-bd50d17b5bae)
+
 ### 關於評分
 
 1. 可行性：盡量說明你確切服務了誰，你解決了誰的痛點。
